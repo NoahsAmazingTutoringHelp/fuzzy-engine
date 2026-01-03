@@ -1,0 +1,4 @@
+*.data.part2, filter=lfs diff=lfs merge=lfs -text
+*.data.part3 filter=lfs diff=lfs merge=lfs -text
+*.data.part1, filter=lfs diff=lfs merge=lfs -text
+*.wasm filter=lfs diff=lfs merge=lfs -text
